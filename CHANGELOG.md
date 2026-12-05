@@ -1,3 +1,13 @@
+## [2.0.14](https://github.com/restinthemiddle/helm/compare/v2.0.13...v2.0.14) (2026-12-05)
+
+### Bug Fixes
+
+* **ci:** keep helm-docs version in a single HELM_DOCS_VERSION variable ([3632793](https://github.com/restinthemiddle/helm/commit/36327931b47a7a754afa9a06f5b9bfd5e1d53512))
+
+### Dependencies
+
+* **deps:** update dependency norwoodj/helm-docs to v1.15.1 ([ed5c7cf](https://github.com/restinthemiddle/helm/commit/ed5c7cfe59724117e48f3345ff38b213249b05c1))
+
 ## [2.0.13](https://github.com/restinthemiddle/helm/compare/v2.0.12...v2.0.13) (2026-11-18)
 
 ### Dependencies
