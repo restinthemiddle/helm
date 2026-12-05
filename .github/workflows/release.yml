@@ -32,10 +32,13 @@ jobs:
         uses: azure/setup-helm@v5
 
       - name: Install helm-docs
+        env:
+          # Single source of truth for the version; Renovate updates this line (see renovate.json).
+          HELM_DOCS_VERSION: 1.15.1
         run: |
           cd /tmp
-          wget https://github.com/norwoodj/helm-docs/releases/download/v1.15.1/helm-docs_1.15.1_Linux_x86_64.tar.gz
-          tar -xzf helm-docs_1.14.2_Linux_x86_64.tar.gz
+          wget "https://github.com/norwoodj/helm-docs/releases/download/v${HELM_DOCS_VERSION}/helm-docs_${HELM_DOCS_VERSION}_Linux_x86_64.tar.gz"
+          tar -xzf "helm-docs_${HELM_DOCS_VERSION}_Linux_x86_64.tar.gz"
           sudo mv helm-docs /usr/local/bin/
 
       - name: Semantic Release
