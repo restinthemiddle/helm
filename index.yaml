@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   restinthemiddle:
   - apiVersion: v2
+    created: "2026-12-05T14:33:18.537892259Z"
+    description: Deploy the HTTP logging proxy with ease
+    digest: 8e3aef66a7bdaacdaea2bda9bee8e6d43685585e191ca9c7545036e23ec51141
+    kubeVersion: '>=1.23.0-0'
+    name: restinthemiddle
+    type: application
+    urls:
+    - https://github.com/restinthemiddle/helm/releases/download/restinthemiddle-2.0.14/restinthemiddle-2.0.14.tgz
+    version: 2.0.14
+  - apiVersion: v2
     created: "2026-11-18T02:11:52.519787715Z"
     description: Deploy the HTTP logging proxy with ease
     digest: c5f755948e9c1ad8fa68e7f4413b50a9f2e8a76b51f99fe1709b79fe31e3c721
@@ -312,4 +322,4 @@ entries:
     urls:
     - https://github.com/restinthemiddle/helm/releases/download/restinthemiddle-0.5.0/restinthemiddle-0.5.0.tgz
     version: 0.5.0
-generated: "2026-11-18T02:11:52.520174367Z"
+generated: "2026-12-05T14:33:18.538156713Z"
