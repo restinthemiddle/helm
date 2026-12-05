@@ -11,7 +11,7 @@
         "/^\\.github\\/workflows\\/.+\\.ya?ml$/"
       ],
       "matchStrings": [
-        "helm-docs/releases/download/v(?<currentValue>[^/]+)/helm-docs_[^_]+_"
+        "HELM_DOCS_VERSION: (?<currentValue>\\S+)"
       ],
       "datasourceTemplate": "github-releases",
       "depNameTemplate": "norwoodj/helm-docs"
