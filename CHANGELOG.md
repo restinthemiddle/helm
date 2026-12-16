@@ -1,3 +1,9 @@
+## [2.0.15](https://github.com/restinthemiddle/helm/compare/v2.0.14...v2.0.15) (2026-12-16)
+
+### Dependencies
+
+* **deps:** update dependency norwoodj/helm-docs to v1.16.0 ([8bf40d9](https://github.com/restinthemiddle/helm/commit/8bf40d9358b3f8ead90f1b0089b9a9e63b7fca12))
+
 ## [2.0.14](https://github.com/restinthemiddle/helm/compare/v2.0.13...v2.0.14) (2026-12-05)
 
 ### Bug Fixes
