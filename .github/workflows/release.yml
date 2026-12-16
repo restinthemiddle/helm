@@ -34,7 +34,7 @@ jobs:
       - name: Install helm-docs
         env:
           # Single source of truth for the version; Renovate updates this line (see renovate.json).
-          HELM_DOCS_VERSION: 1.15.1
+          HELM_DOCS_VERSION: 1.16.0
         run: |
           cd /tmp
           wget "https://github.com/norwoodj/helm-docs/releases/download/v${HELM_DOCS_VERSION}/helm-docs_${HELM_DOCS_VERSION}_Linux_x86_64.tar.gz"
